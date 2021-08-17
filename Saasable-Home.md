@@ -1,4 +1,6 @@
-# Saasable Home
+![Saasable Logo](https://saasable.io/assets/logo/Saasable_logo-128x128-2x.png)
+
+# Saasable Links
 
 - [[Application Status]]
 - [[Saasable Release Notes]]
