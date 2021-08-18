@@ -4,4 +4,5 @@
 
 - [[Application Status]]
 - [[Saasable Release Notes]]
+- [[Security Page]]
 - [Vulnerability Disclosure Policy](https://www.getsaasable.com/vulnerability-disclosure-policy)
