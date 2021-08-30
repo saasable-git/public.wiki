@@ -1,5 +1,11 @@
 # Saasable Release Notes
 
+## [1.27.0] - 2021-08-30
+### Added
+- Updated products/services filter to allow for multiple item
+### Other
+- Version number bumped to keep frontend and backend in sync.
+
 ## [1.23.6] - 2021-08-30
 ### Fixed
 - Minor bugfixes
