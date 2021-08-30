@@ -1,5 +1,9 @@
 # Saasable Release Notes
 
+## [1.23.6] - 2021-08-30
+### Fixed
+- Minor bugfixes
+
 ## [1.23.5] - 2021-08-23
 ### Security
 - Added SRI hashes for external resources
