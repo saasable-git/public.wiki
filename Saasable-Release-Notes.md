@@ -1,8 +1,18 @@
 # Saasable Release Notes
 
+## [1.28.1] - 2021-09-01
+### Fixed
+- Bug in Saas IQ tab that prevented it from loading
+
+## [1.28.0] - 2021-09-01
+### Added
+- `Content-Security-Policy`
+### Fixed
+- Minor bugfixes
+
 ## [1.27.0] - 2021-08-30
 ### Added
-- Updated products/services filter to allow for multiple item
+- Updated products/services filter to allow for multiple items
 ### Other
 - Version number bumped to keep frontend and backend in sync.
 
