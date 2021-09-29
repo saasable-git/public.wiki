@@ -1,5 +1,10 @@
 # Saasable Release Notes
 
+## [1.30.0] - 2021-09-29
+### Fixed
+- Updated Intuit QuickBooks buttons to newer official versions
+- We now automatically mark companies as disconnected when you disconnect via QuickBooks
+
 ## [1.28.1] - 2021-09-01
 ### Fixed
 - Bug in Saas IQ tab that prevented it from loading
