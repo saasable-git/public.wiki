@@ -1,6 +1,6 @@
 # Saasable Release Notes
 
-[1.30.3] - 2021-10-12
+## [1.30.3] - 2021-10-12
 ### Fixed
 - Minor bug fixes
 
