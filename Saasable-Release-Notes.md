@@ -1,5 +1,9 @@
 # Saasable Release Notes
 
+[1.30.3] - 2021-10-12
+### Fixed
+- Minor bug fixes
+
 ## [1.30.2] - 2021-10-11
 ### Fixed
 - QuickBooks: Accounts with multiple currencies now display correctly
