@@ -1,5 +1,9 @@
 # Saasable Release Notes
 
+## [1.30.5] - 2021-10-18
+### Fixed
+- Font and other minor UI fixes
+
 ## [1.30.4] - 2021-10-12
 ### Fixed
 - Minor bug fixes
