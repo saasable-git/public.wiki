@@ -1,5 +1,14 @@
 # Saasable Release Notes
 
+## [1.32.0] — 2021-11-19
+### Fixed
+- MRR calculations no longer include taxes
+- Filtering by product/service now only includes revenue from those products/service; other items on invoice are skipped
+- "MRR Adjustments" and "CAC and COGS Adjustments" tables are greatly improved
+  - Sorting/filtering/paging works
+  - No longer loses state upon save
+- Other minor bug fixes
+
 ## [1.31.0] — 2021-10-20
 ### Fixed
 - Framework updates
