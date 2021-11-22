@@ -1,5 +1,9 @@
 # Saasable Release Notes
 
+## [1.32.1] — 2021-11-22
+### Fixed
+- Minor bug introduced in 1.32.0
+
 ## [1.32.0] — 2021-11-19
 ### Fixed
 - MRR calculations no longer include taxes
