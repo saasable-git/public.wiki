@@ -1,5 +1,9 @@
 # Saasable Release Notes
 
+## [1.33.0] — 2021-11-22
+### Added
+- New "Products and Services Adjustment" tab under "Adjust Metrics" screen; can exclude products and services from all MRR calculations.
+
 ## [1.32.1] — 2021-11-22
 ### Fixed
 - Minor bug introduced in 1.32.0
